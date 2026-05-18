@@ -1,0 +1,74 @@
+[
+  {
+    "country_iso3": "IND",
+    "year": 2020,
+    "gdp_usd": 2664000000000.0,
+    "population": 1380004385
+  },
+  {
+    "country_iso3": "IND",
+    "year": 2021,
+    "gdp_usd": 3150000000000.0,
+    "population": 1393409038
+  },
+  {
+    "country_iso3": "IND",
+    "year": 2022,
+    "gdp_usd": 3385000000000.0,
+    "population": 1407563842
+  },
+  {
+    "country_iso3": "USA",
+    "year": 2020,
+    "gdp_usd": 21060000000000.0,
+    "population": 331501080
+  },
+  {
+    "country_iso3": "USA",
+    "year": 2021,
+    "gdp_usd": 23320000000000.0,
+    "population": 332031554
+  },
+  {
+    "country_iso3": "USA",
+    "year": 2022,
+    "gdp_usd": 25460000000000.0,
+    "population": 334805269
+  },
+  {
+    "country_iso3": "CHN",
+    "year": 2020,
+    "gdp_usd": 14690000000000.0,
+    "population": 1411100000
+  },
+  {
+    "country_iso3": "CHN",
+    "year": 2021,
+    "gdp_usd": 17730000000000.0,
+    "population": 1412600000
+  },
+  {
+    "country_iso3": "CHN",
+    "year": 2022,
+    "gdp_usd": 17960000000000.0,
+    "population": 1412000000
+  },
+  {
+    "country_iso3": "DEU",
+    "year": 2020,
+    "gdp_usd": 3884000000000.0,
+    "population": 83166711
+  },
+  {
+    "country_iso3": "DEU",
+    "year": 2021,
+    "gdp_usd": 4260000000000.0,
+    "population": 83237124
+  },
+  {
+    "country_iso3": "DEU",
+    "year": 2022,
+    "gdp_usd": 4076000000000.0,
+    "population": 84358845
+  }
+]

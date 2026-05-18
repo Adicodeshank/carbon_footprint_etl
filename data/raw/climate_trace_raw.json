@@ -1,0 +1,562 @@
+[
+  {
+    "country_iso3": "IND",
+    "sector": "power",
+    "year": 2015,
+    "co2_mt": 950.0,
+    "ch4_mt": 2.8,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "power",
+    "year": 2016,
+    "co2_mt": 980.0,
+    "ch4_mt": 2.9,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "power",
+    "year": 2017,
+    "co2_mt": 1010.0,
+    "ch4_mt": 3.0,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "power",
+    "year": 2018,
+    "co2_mt": 1040.0,
+    "ch4_mt": 3.1,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "power",
+    "year": 2019,
+    "co2_mt": 1070.0,
+    "ch4_mt": 3.1,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "power",
+    "year": 2020,
+    "co2_mt": 1050.0,
+    "ch4_mt": 3.0,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "power",
+    "year": 2021,
+    "co2_mt": 1100.0,
+    "ch4_mt": 3.2,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "power",
+    "year": 2022,
+    "co2_mt": 1800.0,
+    "ch4_mt": 5.0,
+    "n2o_mt": 0.7,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "transportation",
+    "year": 2015,
+    "co2_mt": 270.0,
+    "ch4_mt": 0.6,
+    "n2o_mt": 0.08,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "transportation",
+    "year": 2016,
+    "co2_mt": 285.0,
+    "ch4_mt": 0.7,
+    "n2o_mt": 0.09,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "transportation",
+    "year": 2017,
+    "co2_mt": 300.0,
+    "ch4_mt": 0.7,
+    "n2o_mt": 0.09,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "transportation",
+    "year": 2018,
+    "co2_mt": 315.0,
+    "ch4_mt": 0.8,
+    "n2o_mt": 0.1,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "transportation",
+    "year": 2019,
+    "co2_mt": 330.0,
+    "ch4_mt": 0.8,
+    "n2o_mt": 0.1,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "transportation",
+    "year": 2020,
+    "co2_mt": 290.0,
+    "ch4_mt": 0.7,
+    "n2o_mt": 0.09,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "transportation",
+    "year": 2021,
+    "co2_mt": 340.0,
+    "ch4_mt": 0.8,
+    "n2o_mt": 0.1,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "IND",
+    "sector": "transportation",
+    "year": 2022,
+    "co2_mt": 360.0,
+    "ch4_mt": 0.9,
+    "n2o_mt": 0.1,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "power",
+    "year": 2015,
+    "co2_mt": 3900.0,
+    "ch4_mt": 4.2,
+    "n2o_mt": 0.6,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "power",
+    "year": 2016,
+    "co2_mt": 4000.0,
+    "ch4_mt": 4.3,
+    "n2o_mt": 0.7,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "power",
+    "year": 2017,
+    "co2_mt": 4100.0,
+    "ch4_mt": 4.4,
+    "n2o_mt": 0.7,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "power",
+    "year": 2018,
+    "co2_mt": 4300.0,
+    "ch4_mt": 4.6,
+    "n2o_mt": 0.7,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "power",
+    "year": 2019,
+    "co2_mt": 4500.0,
+    "ch4_mt": 4.8,
+    "n2o_mt": 0.8,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "power",
+    "year": 2020,
+    "co2_mt": 4600.0,
+    "ch4_mt": 4.9,
+    "n2o_mt": 0.8,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "power",
+    "year": 2021,
+    "co2_mt": 6500.0,
+    "ch4_mt": 7.0,
+    "n2o_mt": 1.1,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "power",
+    "year": 2022,
+    "co2_mt": 5400.0,
+    "ch4_mt": 5.7,
+    "n2o_mt": 0.9,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "manufacturing",
+    "year": 2015,
+    "co2_mt": 1800.0,
+    "ch4_mt": 2.2,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "manufacturing",
+    "year": 2016,
+    "co2_mt": 1850.0,
+    "ch4_mt": 2.3,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "manufacturing",
+    "year": 2017,
+    "co2_mt": 1920.0,
+    "ch4_mt": 2.4,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "manufacturing",
+    "year": 2018,
+    "co2_mt": 1980.0,
+    "ch4_mt": 2.5,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "manufacturing",
+    "year": 2019,
+    "co2_mt": 2020.0,
+    "ch4_mt": 2.6,
+    "n2o_mt": 0.5,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "manufacturing",
+    "year": 2020,
+    "co2_mt": 2050.0,
+    "ch4_mt": 2.7,
+    "n2o_mt": 0.5,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "manufacturing",
+    "year": 2021,
+    "co2_mt": 2200.0,
+    "ch4_mt": 2.9,
+    "n2o_mt": 0.5,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "CHN",
+    "sector": "manufacturing",
+    "year": 2022,
+    "co2_mt": 2150.0,
+    "ch4_mt": 2.8,
+    "n2o_mt": 0.5,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "power",
+    "year": 2015,
+    "co2_mt": 2000.0,
+    "ch4_mt": 2.4,
+    "n2o_mt": 0.4,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "power",
+    "year": 2016,
+    "co2_mt": 1940.0,
+    "ch4_mt": 2.3,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "power",
+    "year": 2017,
+    "co2_mt": 1880.0,
+    "ch4_mt": 2.2,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "power",
+    "year": 2018,
+    "co2_mt": 1900.0,
+    "ch4_mt": 2.2,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "power",
+    "year": 2019,
+    "co2_mt": 1850.0,
+    "ch4_mt": 2.2,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "power",
+    "year": 2020,
+    "co2_mt": 1710.0,
+    "ch4_mt": 2.0,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "power",
+    "year": 2021,
+    "co2_mt": 1760.0,
+    "ch4_mt": 2.1,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "power",
+    "year": 2022,
+    "co2_mt": 1740.0,
+    "ch4_mt": 2.1,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "transportation",
+    "year": 2015,
+    "co2_mt": 1700.0,
+    "ch4_mt": 1.9,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "transportation",
+    "year": 2016,
+    "co2_mt": 1720.0,
+    "ch4_mt": 1.9,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "transportation",
+    "year": 2017,
+    "co2_mt": 1730.0,
+    "ch4_mt": 2.0,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "transportation",
+    "year": 2018,
+    "co2_mt": 1740.0,
+    "ch4_mt": 2.0,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "transportation",
+    "year": 2019,
+    "co2_mt": 1750.0,
+    "ch4_mt": 2.0,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "transportation",
+    "year": 2020,
+    "co2_mt": 1480.0,
+    "ch4_mt": 1.7,
+    "n2o_mt": 0.2,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "transportation",
+    "year": 2021,
+    "co2_mt": 1620.0,
+    "ch4_mt": 1.8,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "USA",
+    "sector": "transportation",
+    "year": 2022,
+    "co2_mt": 1660.0,
+    "ch4_mt": 1.9,
+    "n2o_mt": 0.3,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "DEU",
+    "sector": "power",
+    "year": 2015,
+    "co2_mt": 310.0,
+    "ch4_mt": 0.6,
+    "n2o_mt": 0.07,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "DEU",
+    "sector": "power",
+    "year": 2016,
+    "co2_mt": 300.0,
+    "ch4_mt": 0.6,
+    "n2o_mt": 0.07,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "DEU",
+    "sector": "power",
+    "year": 2017,
+    "co2_mt": 285.0,
+    "ch4_mt": 0.5,
+    "n2o_mt": 0.06,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "DEU",
+    "sector": "power",
+    "year": 2018,
+    "co2_mt": 270.0,
+    "ch4_mt": 0.5,
+    "n2o_mt": 0.06,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "DEU",
+    "sector": "power",
+    "year": 2019,
+    "co2_mt": 250.0,
+    "ch4_mt": 0.5,
+    "n2o_mt": 0.06,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "DEU",
+    "sector": "power",
+    "year": 2020,
+    "co2_mt": 225.0,
+    "ch4_mt": 0.4,
+    "n2o_mt": 0.05,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "DEU",
+    "sector": "power",
+    "year": 2021,
+    "co2_mt": 240.0,
+    "ch4_mt": 0.5,
+    "n2o_mt": 0.05,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  },
+  {
+    "country_iso3": "DEU",
+    "sector": "power",
+    "year": 2022,
+    "co2_mt": 235.0,
+    "ch4_mt": 0.4,
+    "n2o_mt": 0.05,
+    "data_source": "climatetrace",
+    "is_estimated": false
+  }
+]
